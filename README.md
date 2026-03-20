@@ -1,6 +1,6 @@
 # Ramadhan CTF Multi-VPS Infrastructure Guide
 
-> **Author:** A battle-hardened DevOps engineer who’s seen more broken Swarms than a beekeeper in a hurricane.
+> **Author:** A cybersecurity enthusiast who loves building things, gets lost in bugs, and just enjoys doing DevOps (but isn't a DevOps engineer). Always open to advice, help, recommendations, and feedback!
 
 ---
 
